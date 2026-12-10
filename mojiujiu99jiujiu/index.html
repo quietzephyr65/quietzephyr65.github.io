@@ -1,0 +1,701 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>摸久久99九九干草干视频_高清短视频平台_在线观看与创作者社区</title>
+<meta name="description" content="摸久久99九九干草干视频是专注高清短视频观看与原创内容分享的平台，聚合创作者社区、热门榜单、分类频道与收藏互动，提供流畅流畅的在线观看体验。">
+<meta name="keywords" content="摸久久99九九干草干视频,高清短视频,在线观看,创作者社区,热门榜单">
+<meta name="theme-color" content="#2c3e8f">
+<style>
+:root{
+  --primary:#2c3e8f;
+  --primary-light:#4a5fc1;
+  --accent:#e8a33d;
+  --accent-dark:#c9832a;
+  --bg:#f4f6fb;
+  --surface:#ffffff;
+  --text:#1d2233;
+  --muted:#5a6178;
+  --border:#e3e7f2;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(44,62,143,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  background:var(--bg);color:var(--text);line-height:1.75;font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent-dark);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.container{width:100%;max-width:1180px;margin:0 auto;padding:0 5vw}
+@media(min-width:1024px){.container{padding:0 24px}}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:66px}
+.logo{font-size:1.05rem;font-weight:800;color:var(--primary);letter-spacing:.5px;display:flex;align-items:center;gap:8px;line-height:1.3;max-width:60%}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--primary-light),var(--accent));flex:none}
+.nav{display:flex;align-items:center;gap:4px}
+.nav a{padding:8px 12px;border-radius:8px;font-size:.93rem;font-weight:600;color:var(--muted)}
+.nav a:hover,.nav a:focus-visible{background:var(--bg);color:var(--primary);text-decoration:none}
+.nav-toggle{display:none;background:none;border:1px solid var(--border);border-radius:10px;padding:8px 12px;font-size:1rem;cursor:pointer;color:var(--primary)}
+@media(max-width:860px){
+  .nav{display:none;position:absolute;top:66px;left:0;right:0;flex-direction:column;align-items:stretch;background:var(--surface);border-bottom:1px solid var(--border);padding:10px 5vw 16px;box-shadow:var(--shadow);gap:2px}
+  .nav.open{display:flex}
+  .nav a{padding:12px 14px}
+  .nav-toggle{display:block}
+}
+
+/* hero */
+.hero{background:linear-gradient(150deg,#232f6e 0%,#2c3e8f 45%,#4356b8 100%);color:#eef1ff;padding:clamp(42px,7vw,84px) 0 clamp(38px,6vw,70px);position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-8%;top:-30%;width:52vw;height:52vw;max-width:560px;max-height:560px;border-radius:50%;background:radial-gradient(circle,rgba(232,163,61,.30),transparent 65%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:32px;align-items:center;position:relative;z-index:1}
+@media(min-width:900px){.hero-grid{grid-template-columns:1.15fr .85fr;gap:48px}}
+.hero h1{font-size:clamp(1.65rem,4.4vw,2.7rem);line-height:1.32;font-weight:800;letter-spacing:.5px;margin-bottom:18px}
+.hero h1 .hl{color:var(--accent)}
+.hero p.lead{font-size:clamp(.98rem,1.6vw,1.1rem);color:#cfd6f7;max-width:36em;margin-bottom:26px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 24px;border-radius:999px;font-weight:700;font-size:.95rem;border:2px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s}
+.btn-primary{background:var(--accent);color:#2b1c02}
+.btn-primary:hover,.btn-primary:focus-visible{background:#f2b451;color:#2b1c02;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.22)}
+.btn-ghost{background:transparent;color:#eef1ff;border-color:rgba(255,255,255,.42)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.12);color:#fff;text-decoration:none}
+.hero-visual{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.hero-card{border-radius:var(--radius);overflow:hidden;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.16)}
+.hero-card img{aspect-ratio:16/11;object-fit:cover;width:100%;transition:transform .5s}
+.hero-card:hover img{transform:scale(1.05)}
+.hero-card span{display:block;padding:8px 12px;font-size:.78rem;font-weight:600;color:#dfe4ff}
+.hero-card:nth-child(2){transform:translateY(18px)}
+.hero-meta{display:flex;gap:22px;flex-wrap:wrap;margin-top:26px;font-size:.85rem;color:#c3ccf4}
+.hero-meta strong{display:block;color:#fff;font-size:1.25rem;font-weight:800}
+
+/* section basics */
+.section{padding:clamp(44px,6vw,78px) 0}
+.section.alt{background:var(--surface)}
+.section-head{max-width:44em;margin-bottom:clamp(26px,4vw,42px)}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;color:var(--accent-dark);background:#fdf1dd;border-radius:999px;padding:4px 14px;margin-bottom:12px}
+.section-head h2{font-size:clamp(1.35rem,2.8vw,1.95rem);line-height:1.4;color:var(--primary);margin-bottom:12px}
+.section-head p{color:var(--muted);font-size:.97rem}
+
+/* feature grid */
+.grid-3{display:grid;grid-template-columns:1fr;gap:18px}
+@media(min-width:640px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:960px){.grid-3{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:24px;transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d2ee}
+.card .ico{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.2rem;font-weight:800;background:linear-gradient(135deg,#e8ecfd,#f7e8cf);color:var(--primary);margin-bottom:14px}
+.card h3{font-size:1.06rem;color:var(--primary);margin-bottom:8px}
+.card p{font-size:.92rem;color:var(--muted)}
+
+/* video list + filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px;align-items:center}
+.chip{border:1.5px solid var(--border);background:var(--surface);color:var(--muted);padding:8px 18px;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;transition:all .2s}
+.chip:hover{border-color:var(--primary-light);color:var(--primary)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff}
+.search-wrap{position:relative;flex:1 1 220px;max-width:320px;margin-left:auto}
+.search-wrap input{width:100%;padding:10px 16px;border-radius:999px;border:1.5px solid var(--border);font-size:.9rem;background:var(--surface);color:var(--text)}
+.search-wrap input:focus{border-color:var(--primary-light);outline:none;box-shadow:0 0 0 3px rgba(74,95,193,.18)}
+.no-result{display:none;padding:28px;text-align:center;color:var(--muted);background:var(--surface);border-radius:var(--radius);border:1px dashed var(--border)}
+.video-grid{display:grid;grid-template-columns:1fr;gap:20px}
+@media(min-width:600px){.video-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:960px){.video-grid{grid-template-columns:repeat(3,1fr)}}
+.video-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.video-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.video-thumb{position:relative;overflow:hidden}
+.video-thumb img{aspect-ratio:16/9;object-fit:cover;width:100%;transition:transform .5s}
+.video-card:hover .video-thumb img{transform:scale(1.06)}
+.badge{position:absolute;top:10px;left:10px;background:rgba(29,34,51,.78);color:#fff;font-size:.72rem;font-weight:700;padding:3px 10px;border-radius:999px;backdrop-filter:blur(4px)}
+.video-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.video-body h3{font-size:1rem;line-height:1.5;color:var(--text)}
+.video-body p{font-size:.86rem;color:var(--muted);flex:1}
+.video-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:4px}
+.like-btn{background:none;border:1.5px solid var(--border);border-radius:999px;padding:5px 14px;font-size:.82rem;font-weight:700;color:var(--muted);cursor:pointer;transition:all .2s}
+.like-btn:hover{border-color:var(--accent);color:var(--accent-dark)}
+.like-btn.liked{background:#fdf1dd;border-color:var(--accent);color:var(--accent-dark)}
+.tag{font-size:.74rem;font-weight:700;color:var(--primary);background:#eef1fc;padding:3px 10px;border-radius:6px}
+
+/* stats band */
+.stats{background:linear-gradient(120deg,#2c3e8f,#4356b8);color:#fff;border-radius:var(--radius);padding:clamp(26px,4vw,42px);display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+@media(min-width:800px){.stats{grid-template-columns:repeat(4,1fr)}}
+.stat{text-align:center}
+.stat strong{display:block;font-size:clamp(1.6rem,3.4vw,2.2rem);font-weight:800;color:var(--accent);line-height:1.2}
+.stat span{font-size:.86rem;color:#d3daf7}
+
+/* two column story */
+.two-col{display:grid;grid-template-columns:1fr;gap:32px;align-items:center}
+@media(min-width:900px){.two-col{grid-template-columns:1fr 1fr;gap:52px}}
+.two-col img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.two-col h2{font-size:clamp(1.3rem,2.6vw,1.8rem);color:var(--primary);margin-bottom:14px}
+.two-col p{color:var(--muted);font-size:.95rem;margin-bottom:14px}
+.mini-list{list-style:none;display:grid;gap:10px;margin-top:6px}
+.mini-list li{position:relative;padding-left:26px;font-size:.92rem;color:var(--muted)}
+.mini-list li::before{content:"✓";position:absolute;left:0;top:0;color:var(--accent-dark);font-weight:800}
+
+/* faq */
+.faq-item{background:var(--surface);border:1px solid var(--border);border-radius:12px;margin-bottom:12px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:18px 20px;font-size:.98rem;font-weight:700;color:var(--text);cursor:pointer;display:flex;justify-content:space-between;gap:14px;align-items:center}
+.faq-q:hover{color:var(--primary)}
+.faq-q .arrow{transition:transform .25s;flex:none;color:var(--primary-light);font-weight:800}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 20px}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:18px}
+.faq-a p{font-size:.91rem;color:var(--muted)}
+
+/* join cta */
+.cta{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:clamp(28px,4vw,46px);display:grid;gap:22px;align-items:center}
+@media(min-width:820px){.cta{grid-template-columns:1.4fr .6fr}}
+.cta h2{font-size:clamp(1.3rem,2.6vw,1.75rem);color:var(--primary);margin-bottom:10px}
+.cta p{color:var(--muted);font-size:.94rem}
+.cta-actions{display:flex;flex-wrap:wrap;gap:12px}
+
+/* footer */
+.site-footer{background:#1b2350;color:#b9c2e8;padding:clamp(38px,5vw,58px) 0 26px;margin-top:20px}
+.footer-grid{display:grid;grid-template-columns:1fr;gap:30px;margin-bottom:34px}
+@media(min-width:700px){.footer-grid{grid-template-columns:1.4fr 1fr 1fr}}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:12px}
+.site-footer p{font-size:.88rem;line-height:1.8}
+.site-footer ul{list-style:none;display:grid;gap:8px}
+.site-footer ul a{color:#b9c2e8;font-size:.88rem}
+.site-footer ul a:hover,.site-footer ul a:focus-visible{color:var(--accent)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:.82rem;color:#8d97c6}
+
+/* to top */
+.to-top{position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;border:none;background:var(--primary);color:#fff;font-size:1.15rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;transform:translateY(14px);pointer-events:none;transition:all .3s;z-index:120}
+.to-top.show{opacity:1;transform:none;pointer-events:auto}
+.to-top:hover{background:var(--primary-light)}
+
+/* toast */
+.toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);background:#1d2233;color:#fff;font-size:.88rem;padding:11px 22px;border-radius:999px;opacity:0;pointer-events:none;transition:all .3s;z-index:200;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"摸久久99九九干草干视频",
+  "url":"https://www.example.com/",
+  "description":"摸久久99九九干草干视频是专注高清短视频观看与原创内容分享的平台，聚合创作者社区、热门榜单与分类频道。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"摸久久99九九干草干视频",
+  "url":"https://www.example.com/",
+  "description":"高清短视频在线观看与创作者社区平台。",
+  "foundingDate":"2021-06-18",
+  "areaServed":"CN"
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>摸久久99九九干草干视频</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#about">平台介绍</a>
+      <a href="#channels">内容频道</a>
+      <a href="#hot">热门推荐</a>
+      <a href="#creator">创作者社区</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <h1>摸久久99九九干草干视频：让每一段<span class="hl">高清短片</span>都值得被看见</h1>
+        <p class="lead">摸久久99九九干草干视频以高清画质、顺滑播放与真实社区互动为核心，聚合生活、旅行、美食、科技与创意影像内容，帮助观众快速找到喜欢的短片，也帮助创作者稳定积累长期观众。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#hot">浏览热门内容</a>
+          <a class="btn btn-ghost" href="#creator">了解创作者计划</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>12,600+</strong>原创短片上架</div>
+          <div><strong>3,800+</strong>活跃创作者</div>
+          <div><strong>日均 46 万</strong>次播放互动</div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-card">
+          <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=640&q=70" alt="摸久久99九九干草干视频城市夜景短片封面">
+          <span>城市夜色 · 4K 短片</span>
+        </div>
+        <div class="hero-card">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=640&q=70" alt="摸久久99九九干草干视频美食探店短片封面">
+          <span>美食探店 · 高清记录</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">平台介绍</span>
+        <h2>一个专注观看体验与内容质量的短视频平台</h2>
+        <p>摸久久99九九干草干视频自成立以来，始终把「看得清、看得顺、看得久」作为产品底线。平台围绕高清播放、分类检索与社区互动三项能力持续打磨，让观众用更少时间找到更合适的内容。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">4K</div>
+          <h3>高清画质与稳定码率</h3>
+          <p>平台支持多档清晰度自适应，弱网环境自动降码率，强网环境优先输出高清画面。摸久久99九九干草干视频对上传素材进行转码与画面校验，减少花屏与卡顿，让播放过程更连贯。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">⌕</div>
+          <h3>多维分类与快速检索</h3>
+          <p>按生活、旅行、美食、科技、创意、纪录等频道组织内容，配合标签筛选与关键词搜索，观众可以在几秒内定位到想看的高清短片，减少无效滑动的时间消耗。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">♥</div>
+          <h3>真实社区互动</h3>
+          <p>点赞、收藏与评论构成摸久久99九九干草干视频的内容反馈链路。观众的选择会影响榜单排序，创作者的用心表达也能通过数据被看见，形成更健康的创作循环。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>内容安全与审核</h3>
+          <p>平台建立人工与智能结合的审核流程，对标题、封面、画面与评论进行多轮检查，为观众提供更安心的浏览环境，也为品牌合作方提供可预期的内容质量。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">↻</div>
+          <h3>跨端同步观看</h3>
+          <p>手机、平板与桌面浏览器共用同一账号体系，收藏与观看记录自动同步。无论通勤路上还是家中大屏，摸久久99九九干草干视频都尽量保持一致的操作习惯。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">✎</div>
+          <h3>创作者成长支持</h3>
+          <p>从剪辑模板、封面建议到选题分析与流量诊断，平台为新人创作者提供可执行的方法。摸久久99九九干草干视频希望每位认真拍片的人都能找到自己的观众。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHANNELS -->
+  <section class="section alt" id="channels">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">内容频道</span>
+        <h2>按兴趣浏览，摸久久99九九干草干视频的六个主要内容方向</h2>
+        <p>不同频道的镜头语言与节奏各不相同。我们把内容按场景组织，方便观众选择适合当下心情的短片，也方便创作者找到垂直领域的同路人。</p>
+      </div>
+      <div class="two-col">
+        <div>
+          <h2>从城市街拍到山野纪录，短片的题材比想象更宽</h2>
+          <p>生活频道记录日常里的小细节：清晨的早餐摊、午后的旧书店、雨后的街道反光。旅行频道更强调空间的转换感，用镜头串联路线与风物。美食频道关注食材与火候，科技频道则把复杂原理拆成易懂的片段。</p>
+          <p>创意频道鼓励实验性表达，纪录频道保留长线观察。摸久久99九九干草干视频在这些方向持续投入编辑力量，通过专题页与合集页把分散的作品串联起来，让好内容不因时间流逝而被淹没。</p>
+          <ul class="mini-list">
+            <li>生活日常：通勤、家居、城市观察与人物采访</li>
+            <li>旅行风物：路线攻略、地方文化、自然景观</li>
+            <li>美食料理：家常菜、探店、食材溯源</li>
+            <li>科技数码：产品体验、原理科普、效率工具</li>
+            <li>创意影像：短片实验、运镜技巧、视觉设计</li>
+            <li>纪录观察：长期跟拍、行业故事、人物群像</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=760&q=70" alt="摸久久99九九干草干视频旅行频道收录的山野公路高清画面">
+      </div>
+    </div>
+  </section>
+
+  <!-- HOT LIST w/ filter + likes -->
+  <section class="section" id="hot">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">热门推荐</span>
+        <h2>本周热门短片，可筛选、可点赞</h2>
+        <p>榜单根据播放完成率、互动量与收藏数综合排序，每日更新。使用下方标签筛选频道，或在搜索框输入关键词快速定位。点赞会即时记录在当前浏览器。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="频道筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="生活">生活</button>
+        <button class="chip" data-filter="旅行">旅行</button>
+        <button class="chip" data-filter="美食">美食</button>
+        <button class="chip" data-filter="科技">科技</button>
+        <button class="chip" data-filter="创意">创意</button>
+        <div class="search-wrap">
+          <input type="search" id="searchInput" placeholder="搜索片名或标签…" aria-label="搜索短片">
+        </div>
+      </div>
+
+      <div class="video-grid" id="videoGrid">
+        <article class="video-card" data-cat="生活" data-title="清晨六点的城市早餐摊">
+          <div class="video-thumb">
+            <span class="badge">高清</span>
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=640&q=70" alt="摸久久99九九干草干视频生活频道早餐摊短片封面">
+          </div>
+          <div class="video-body">
+            <span class="tag">生活</span>
+            <h3>清晨六点的城市早餐摊</h3>
+            <p>跟拍一家开了十七年的早餐摊，记录热气、节奏与熟客之间的默契。</p>
+            <div class="video-foot">
+              <button class="like-btn" type="button" aria-pressed="false">👍 <span>312</span></button>
+              <span style="font-size:.8rem;color:var(--muted)">8.2 万播放</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="旅行" data-title="沿着河谷公路开三天">
+          <div class="video-thumb">
+            <span class="badge">4K</span>
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=640&q=70" alt="摸久久99九九干草干视频旅行频道河谷公路短片封面">
+          </div>
+          <div class="video-body">
+            <span class="tag">旅行</span>
+            <h3>沿着河谷公路开三天</h3>
+            <p>从晨雾到黄昏，用三段路程展示河谷公路的光线变化与沿途小镇生活。</p>
+            <div class="video-foot">
+              <button class="like-btn" type="button" aria-pressed="false">👍 <span>486</span></button>
+              <span style="font-size:.8rem;color:var(--muted)">12.4 万播放</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="美食" data-title="一锅汤的八小时">
+          <div class="video-thumb">
+            <span class="badge">热门</span>
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=640&q=70" alt="摸久久99九九干草干视频美食频道慢炖汤品短片封面">
+          </div>
+          <div class="video-body">
+            <span class="tag">美食</span>
+            <h3>一锅汤的八小时</h3>
+            <p>以延时镜头呈现慢炖过程，讲解火候、食材比例与汤色变化的关键节点。</p>
+            <div class="video-foot">
+              <button class="like-btn" type="button" aria-pressed="false">👍 <span>589</span></button>
+              <span style="font-size:.8rem;color:var(--muted)">15.1 万播放</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="科技" data-title="把复杂原理讲成三分钟">
+          <div class="video-thumb">
+            <span class="badge">科普</span>
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=640&q=70" alt="摸久久99九九干草干视频科技频道芯片科普短片封面">
+          </div>
+          <div class="video-body">
+            <span class="tag">科技</span>
+            <h3>把复杂原理讲成三分钟</h3>
+            <p>用动画与实拍结合的方式，拆解芯片、传感器与无线传输的基本工作方式。</p>
+            <div class="video-foot">
+              <button class="like-btn" type="button" aria-pressed="false">👍 <span>421</span></button>
+              <span style="font-size:.8rem;color:var(--muted)">9.7 万播放</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="创意" data-title="雨滴落下的三十种样子">
+          <div class="video-thumb">
+            <span class="badge">实验</span>
+            <img src="https://images.unsplash.com/photo-1515694346937-94d85e41e6f0?auto=format&fit=crop&w=640&q=70" alt="摸久久99九九干草干视频创意频道雨滴微距短片封面">
+          </div>
+          <div class="video-body">
+            <span class="tag">创意</span>
+            <h3>雨滴落下的三十种样子</h3>
+            <p>高速摄影与微距镜头下的水花实验，配合环境声设计，呈现雨的不同质感。</p>
+            <div class="video-foot">
+              <button class="like-btn" type="button" aria-pressed="false">👍 <span>673</span></button>
+              <span style="font-size:.8rem;color:var(--muted)">18.6 万播放</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="生活" data-title="旧书店的最后一排">
+          <div class="video-thumb">
+            <span class="badge">人物</span>
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=640&q=70" alt="摸久久99九九干草干视频生活频道旧书店人物短片封面">
+          </div>
+          <div class="video-body">
+            <span class="tag">生活</span>
+            <h3>旧书店的最后一排</h3>
+            <p>店主整理书架的四十年，镜头跟随他讲述一本书如何找到下一位读者。</p>
+            <div class="video-foot">
+              <button class="like-btn" type="button" aria-pressed="false">👍 <span>258</span></button>
+              <span style="font-size:.8rem;color:var(--muted)">6.3 万播放</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的短片，换一个关键词或频道试试。</p>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="section alt">
+    <div class="container">
+      <div class="stats">
+        <div class="stat"><strong>12,600+</strong><span>原创短片上架</span></div>
+        <div class="stat"><strong>3,800+</strong><span>认证创作者</span></div>
+        <div class="stat"><strong>46 万</strong><span>日均播放互动</span></div>
+        <div class="stat"><strong>4.8 / 5</strong><span>用户观看满意度</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CREATOR -->
+  <section class="section" id="creator">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">创作者社区</span>
+        <h2>在摸久久99九九干草干视频，把好内容做成长期资产</h2>
+        <p>平台提供从选题到发布的全流程支持。我们不追求短期爆量的技巧，而是帮助创作者建立稳定的内容节奏与可识别的表达风格。</p>
+      </div>
+      <div class="two-col">
+        <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=760&q=70" alt="摸久久99九九干草干视频创作者在剪辑机房制作高清短片">
+        <div>
+          <h2>从第一支短片开始，逐步建立自己的观众</h2>
+          <p>新人常遇到的问题是画面不稳、节奏拖沓、标题乏力。平台的内容诊断工具会给出具体到时间码的建议，例如哪一段可以压缩、哪个镜头更适合做封面，帮助创作者在下一次拍摄中改进。</p>
+          <p>摸久久99九九干草干视频同时开放合集功能，创作者可以把同一主题的短片组织成系列，观众点开一集后更容易连续观看，系列内容的长期播放量通常高于单条作品。</p>
+          <ul class="mini-list">
+            <li>剪辑模板与封面尺寸规范，减少重复劳动</li>
+            <li>选题热度与搜索词趋势，辅助内容规划</li>
+            <li>播放完成率与互动分析，定位流失节点</li>
+            <li>合集与专题推荐位，延长内容生命周期</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section alt" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于观看与创作的常见疑问</h2>
+        <p>以下问题整理自用户反馈，点击标题展开查看说明。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">摸久久99九九干草干视频需要注册才能观看吗？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>大多数短片可直接观看。点赞、收藏、同步观看记录与参与评论需要登录账号，注册流程仅需手机号验证，平台不会向第三方出售个人信息。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">高清播放会不会很吃流量？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>播放器会根据当前网络自动选择清晰度，也可在设置中手动锁定。移动网络下默认使用流量更友好的档位，Wi-Fi 环境下优先输出高清画面。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">普通用户如何上传自己的短片？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>登录后进入创作中心即可上传，支持常见视频格式。上传后需通过内容审核，审核通过的作品会出现在个人主页，并有机会进入频道推荐与本周榜单。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">榜单排序依据是什么？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>排序综合播放完成率、点赞、收藏与评论质量，并做反作弊处理。短时间内的异常互动不会提升排名，长期稳定的优质内容更容易获得推荐位。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">平台对搬运内容怎么处理？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>摸久久99九九干草干视频鼓励原创。发现无授权搬运可提交举报，审核团队会在核实后下架作品并对账号采取相应措施，原创作者可申请版权保护标记。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>准备好分享你的下一支短片了吗？</h2>
+          <p>无论是三分钟的城市观察，还是一整天的山野记录，摸久久99九九干草干视频都欢迎你把镜头里的真实瞬间交给观众。现在加入，即可使用合集管理、数据分析与推荐位申请等功能。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="joinBtn" type="button">申请成为创作者</button>
+          <button class="btn btn-ghost" id="copyBtn" type="button" style="color:var(--primary);border-color:var(--primary)">复制本站链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>摸久久99九九干草干视频</h4>
+        <p>专注高清短视频观看与原创内容分享的平台，聚合生活、旅行、美食、科技与创意影像频道，为观众与创作者提供稳定的内容生态。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">平台介绍</a></li>
+          <li><a href="#channels">内容频道</a></li>
+          <li><a href="#hot">热门推荐</a></li>
+          <li><a href="#creator">创作者社区</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与说明</h4>
+        <ul>
+          <li>邮箱：hello@mjj99.example</li>
+          <li>工作时间：周一至周五 9:30–18:30</li>
+          <li>内容合作与版权申诉请附作品链接</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 摸久久99九九干草干视频 · 保留所有权利</span>
+      <span>高清短片 · 在线观看 · 创作者社区</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && mainNav.classList.contains('open')){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* toast helper */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* likes */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var num = parseInt(span.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? num + 1 : num - 1;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      if(liked){ showToast('已点赞，感谢你的支持'); }
+    });
+  });
+
+  /* filter + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.video-card'));
+  var searchInput = document.getElementById('searchInput');
+  var noResult = document.getElementById('noResult');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var matchCat = (activeFilter === 'all') || (cat === activeFilter);
+      var matchQ = !q || title.indexOf(q) !== -1 || cat.toLowerCase().indexOf(q) !== -1;
+      var show = matchCat && matchQ;
+      card.style.display = show ? '' : 'none';
+      if(show){ visible++; }
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 120);
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var isOpen = item.classList.contains('open');
+      /* close others for tidy layout */
+      document.querySelectorAll('.faq-item.open').forEach(function(it){
+        it.classList.remove('open');
+        it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* join */
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    showToast('创作者申请通道已开放，请留意邮箱通知');
+  });
+
+  /* copy link */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(fallback);
+    } else {
+      fallback();
+    }
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
