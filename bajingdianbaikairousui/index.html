@@ -1,0 +1,1067 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蕉果魔改短剧_蕉果魔改短剧在线观看_喜剧神改编短剧平台</title>
+<meta name="description" content="蕉果魔改短剧是专注经典影视神改编的短剧平台，汇聚爆笑魔改剧场、创作工坊与观众社区，提供在线观看、剧本共创与会员权益服务。">
+<meta name="keywords" content="蕉果魔改短剧,魔改短剧,神改编,爆笑短剧,短剧在线观看">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#1f5f4a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f5f4a'/%3E%3Cpath d='M18 44c0-14 10-24 28-24-2 16-12 24-28 24z' fill='%23f2c14e'/%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#1f5f4a;
+  --brand-dark:#154235;
+  --brand-light:#2f8a6b;
+  --accent:#f2c14e;
+  --accent-deep:#d99a2b;
+  --ink:#1c2b26;
+  --ink-2:#455c53;
+  --paper:#f5f8f5;
+  --card:#ffffff;
+  --line:#dde7e0;
+  --shadow:0 10px 30px rgba(21,66,53,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,3.4vw,2.7rem)}
+h2{font-size:clamp(1.35rem,2.5vw,2rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.35rem)}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin:0 auto}
+.section{padding:clamp(2.4rem,5vw,4.4rem) 0}
+.section-head{max-width:760px;margin-bottom:clamp(1.4rem,3vw,2.4rem)}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;
+  color:var(--brand-light);font-weight:700;text-transform:uppercase;
+  padding:.2em .7em;border:1px solid var(--line);border-radius:999px;background:#fff;margin-bottom:.9em;
+}
+.lead{color:var(--ink-2);font-size:1.03rem}
+
+/* 顶部导航 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(245,248,245,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;gap:1rem;min-height:66px}
+.logo{
+  font-weight:800;font-size:1.16rem;letter-spacing:.02em;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:30px;height:30px;border-radius:9px;background:var(--brand);
+  display:grid;place-items:center;flex:0 0 auto;
+}
+.logo-mark svg{width:18px;height:18px}
+.nav-menu{
+  display:flex;gap:.25rem;list-style:none;margin:0 0 0 auto;padding:0;align-items:center;
+}
+.nav-menu a{
+  display:block;padding:.5em .8em;border-radius:10px;color:var(--ink-2);font-size:.95rem;font-weight:600;
+}
+.nav-menu a:hover,.nav-menu a:focus-visible{background:#e6f0ea;color:var(--brand-dark);text-decoration:none}
+.nav-menu a[aria-current="page"]{color:var(--brand-dark);background:#e0ece5}
+.nav-actions{display:flex;align-items:center;gap:.5rem;margin-left:.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4em;
+  font:inherit;font-weight:700;cursor:pointer;border-radius:999px;
+  padding:.62em 1.25em;border:1px solid transparent;transition:transform .18s ease,background .18s ease,box-shadow .18s ease;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,95,74,.24)}
+.btn-primary:hover{background:var(--brand-dark);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{background:#e9f2ec;text-decoration:none}
+.btn-accent{background:var(--accent);color:#3a2a05}
+.btn-accent:hover{background:var(--accent-deep);text-decoration:none}
+.nav-toggle{
+  display:none;width:44px;height:44px;border-radius:12px;background:#fff;border:1px solid var(--line);
+  cursor:pointer;margin-left:auto;padding:0;place-items:center;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand-dark);border-radius:2px;position:relative}
+.nav-toggle span::before,.nav-toggle span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--brand-dark);border-radius:2px}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,#14432f 0%,#1f5f4a 46%,#2f8a6b 100%);
+  color:#eef7f2;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% -10%;height:70%;
+  background:radial-gradient(ellipse at center,rgba(242,193,78,.22),transparent 65%);
+  pointer-events:none;
+}
+.hero .container{position:relative;z-index:1;padding:clamp(2.8rem,7vw,5.4rem) 0}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center}
+.hero h1{color:#fff;margin-bottom:.45em}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.slogan{color:#d3e7dc;font-size:1.06rem;max-width:34em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.55rem;margin:1.4rem 0 1.8rem;padding:0;list-style:none}
+.hero-tags li{
+  font-size:.85rem;padding:.38em .9em;border-radius:999px;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);color:#eaf5ee;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+  border-radius:22px;padding:1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card .caption{display:flex;justify-content:space-between;align-items:center;gap:.6rem;padding:.85rem .35rem .2rem;font-size:.9rem;color:#dcefe4}
+.hero-card .caption strong{color:#fff;font-size:1rem}
+.badge-live{
+  display:inline-flex;align-items:center;gap:.35em;font-size:.75rem;font-weight:700;
+  background:var(--accent);color:#3a2a05;padding:.25em .7em;border-radius:999px;white-space:nowrap;
+}
+.badge-live::before{content:"";width:7px;height:7px;border-radius:50%;background:#8a5a06;display:inline-block}
+
+/* 数据条 */
+.stats{border-bottom:1px solid var(--line);background:#fff}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.5rem 0}
+.stat{text-align:center;padding:.4rem 0}
+.stat b{display:block;font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--brand-dark);letter-spacing:.01em}
+.stat span{font-size:.86rem;color:var(--ink-2)}
+
+/* 通用卡片网格 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2.2vw,1.6rem)}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(1rem,2.2vw,1.6rem)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 16px 36px rgba(21,66,53,.16);border-color:#bcd6c8}
+.card-img{position:relative;overflow:hidden}
+.card-img img{aspect-ratio:16/9;object-fit:cover;width:100%;transition:transform .4s ease}
+.card:hover .card-img img{transform:scale(1.045)}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.08rem}
+.card-body p{color:var(--ink-2);font-size:.93rem;margin:0}
+.card-meta{display:flex;flex-wrap:wrap;gap:.5rem;font-size:.78rem;color:var(--ink-2);margin-top:auto;padding-top:.5rem}
+.chip{background:#e9f2ec;color:var(--brand-dark);border-radius:999px;padding:.22em .75em;font-weight:700}
+.chip-accent{background:#fdf1cf;color:#7a5506}
+
+/* 筛选 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;
+  margin-bottom:1.6rem;padding:.7rem;background:#fff;border:1px solid var(--line);border-radius:999px;
+}
+.filter-btn{
+  font:inherit;font-size:.9rem;font-weight:600;cursor:pointer;
+  background:transparent;border:1px solid transparent;color:var(--ink-2);
+  padding:.45em 1em;border-radius:999px;transition:all .18s ease;
+}
+.filter-btn:hover{background:#eef5f0;color:var(--brand-dark)}
+.filter-btn[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.filter-search{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;
+  background:#f2f7f3;border-radius:999px;padding:.25rem .3rem .25rem .9rem;
+}
+.filter-search input{
+  font:inherit;font-size:.9rem;border:0;background:transparent;outline:none;width:11rem;color:var(--ink);padding:.4em 0;
+}
+.filter-search input:focus{outline:none}
+.filter-search .btn{padding:.42em 1em;font-size:.85rem}
+.filter-empty{display:none;color:var(--ink-2);padding:1.4rem;text-align:center;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* 剧场剧集列表横向 */
+.list-row{display:grid;grid-template-columns:1fr;gap:1rem}
+.row-card{
+  display:grid;grid-template-columns:200px 1fr auto;gap:1.2rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;box-shadow:var(--shadow);
+}
+.row-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover}
+.row-card h3{margin:0 0 .3em;font-size:1.05rem}
+.row-card p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.row-card .row-side{display:flex;flex-direction:column;gap:.6rem;align-items:flex-end;min-width:130px}
+
+/* 工坊步骤 */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.2rem;
+  position:relative;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  position:absolute;top:-14px;left:1.2rem;background:var(--brand);color:#fff;
+  font-weight:800;font-size:.8rem;padding:.28em .7em;border-radius:8px;letter-spacing:.05em;
+}
+.step h3{font-size:1rem;margin:.6rem 0 .4rem}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* 工坊互动面板 */
+.panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.2rem,3vw,2rem);box-shadow:var(--shadow);
+}
+.panel-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.2rem,3vw,2.2rem);align-items:start}
+.idea-box{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.6rem}
+.idea-box li{
+  display:flex;justify-content:space-between;align-items:center;gap:.8rem;
+  background:#f4f9f5;border:1px solid var(--line);border-radius:12px;padding:.7rem .95rem;font-size:.94rem;
+}
+.like-btn{
+  font:inherit;font-size:.82rem;font-weight:700;cursor:pointer;border:1px solid var(--line);
+  background:#fff;color:var(--brand-dark);border-radius:999px;padding:.35em .85em;display:inline-flex;gap:.35em;align-items:center;
+  transition:all .18s ease;white-space:nowrap;
+}
+.like-btn:hover{border-color:var(--brand-light);background:#eef6f1}
+.like-btn[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.like-btn[aria-pressed="true"] .heart{color:var(--accent)}
+.heart{color:var(--brand-light);font-size:.95em}
+
+/* 评测 / 文章 */
+.article-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow)}
+.article-card h3{font-size:1.02rem;margin-bottom:.4rem}
+.article-card p{font-size:.92rem;color:var(--ink-2);margin-bottom:.8rem}
+.article-card .byline{font-size:.8rem;color:var(--ink-2);display:flex;gap:.7rem;flex-wrap:wrap;align-items:center}
+.article-card .byline .dot{width:4px;height:4px;background:var(--line);border-radius:50%;display:inline-block}
+
+/* 用户评价 */
+.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.quote{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);
+}
+.quote p{font-size:.95rem;color:var(--ink);margin-bottom:.9rem}
+.quote .who{display:flex;align-items:center;gap:.6rem;font-size:.85rem;color:var(--ink-2)}
+.avatar{
+  width:34px;height:34px;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-weight:700;font-size:.85rem;flex:0 0 auto;
+}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;font:inherit;font-weight:700;font-size:.97rem;color:var(--ink);
+  background:#fff;border:0;padding:1rem 3rem 1rem 1.2rem;cursor:pointer;position:relative;
+}
+.faq-q:hover{background:#f2f8f4}
+.faq-q::after{
+  content:"+";position:absolute;right:1.15rem;top:50%;transform:translateY(-50%);
+  font-size:1.25rem;font-weight:400;color:var(--brand);transition:transform .2s ease;
+}
+.faq-q[aria-expanded="true"]::after{content:"–"}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.93rem}
+.faq-a.open{display:block}
+
+/* CTA 区 */
+.cta{
+  background:linear-gradient(120deg,#154235,#1f5f4a 60%,#2f8a6b);
+  color:#eaf5ee;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#d3e7dc;margin-bottom:0}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:flex-end}
+.cta-note{font-size:.8rem;color:#b6d3c3;margin-top:.6rem;text-align:right}
+
+/* 分享条 */
+.share-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1rem}
+.share-label{font-size:.85rem;color:var(--ink-2);font-weight:700}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,140%);
+  background:var(--brand-dark);color:#fff;font-size:.9rem;font-weight:600;
+  padding:.7em 1.3em;border-radius:999px;box-shadow:0 12px 30px rgba(0,0,0,.28);
+  transition:transform .3s cubic-bezier(.2,.8,.2,1),opacity .3s;opacity:0;z-index:200;pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+
+/* 回到顶部 */
+.back-top{
+  position:fixed;right:22px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;display:grid;place-items:center;
+  box-shadow:0 10px 24px rgba(21,66,53,.3);opacity:0;visibility:hidden;transition:all .25s ease;z-index:90;
+}
+.back-top.show{opacity:1;visibility:visible}
+.back-top:hover{background:var(--brand-dark)}
+.back-top svg{width:20px;height:20px}
+
+/* 页脚 */
+.site-footer{background:#112e24;color:#c6dccf;padding:clamp(2.2rem,4vw,3.2rem) 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.8rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.88rem}
+.site-footer a{color:#c6dccf}
+.site-footer a:hover{color:var(--accent);text-decoration:none}
+.footer-brand p{font-size:.88rem;color:#9fbfa9;max-width:30em}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#8fae99;
+}
+
+/* 焦点可见 */
+:focus-visible{outline:3px solid var(--accent-deep);outline-offset:2px;border-radius:6px}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-card{max-width:560px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .quote-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .panel-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+  .cta-actions{justify-content:flex-start}
+  .cta-note{text-align:left}
+}
+@media (max-width:760px){
+  .nav-toggle{display:grid}
+  .nav-menu{
+    position:absolute;top:66px;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    background:#f7fbf8;border-bottom:1px solid var(--line);
+    padding:.8rem 5vw 1.1rem;margin:0;display:none;
+    box-shadow:0 14px 26px rgba(21,66,53,.10);
+  }
+  .nav-menu.open{display:flex}
+  .nav-menu a{padding:.7em .8em}
+  .nav-actions{display:none}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .grid-3,.grid-2,.quote-grid{grid-template-columns:1fr}
+  .row-card{grid-template-columns:1fr;gap:.9rem}
+  .row-card img{aspect-ratio:16/9}
+  .row-card .row-side{align-items:flex-start;flex-direction:row;flex-wrap:wrap}
+  .filter-search{margin-left:0;width:100%}
+  .filter-search input{width:100%;flex:1}
+  .container{width:min(1180px,93vw)}
+  .site-header{position:sticky}
+}
+@media (max-width:420px){
+  .steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-cta .btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="蕉果魔改短剧首页">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M5 19c0-8 5.5-14 15-14-1 9.5-7 14-15 14Z" fill="#f2c14e"/><path d="M6 19c3-4 7-7 12-8.5" stroke="#154235" stroke-width="1.4" stroke-linecap="round"/></svg>
+      </span>
+      蕉果魔改短剧
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="展开导航菜单">
+      <span></span>
+    </button>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="#theater" aria-current="page">魔改剧场</a></li>
+      <li><a href="#workshop">创作工坊</a></li>
+      <li><a href="#reviews">拆解评测</a></li>
+      <li><a href="#community">观众社区</a></li>
+      <li><a href="#faq">帮助中心</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a class="btn btn-ghost" href="#workshop">投稿入口</a>
+      <a class="btn btn-primary" href="#theater">立即观看</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow" style="background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.28);color:#eaf5ee">品牌官网 · 蕉果魔改短剧</span>
+          <h1 id="hero-title">把经典掰开揉碎，<br>再长出一个<em>好笑的新结局</em></h1>
+          <p class="slogan">蕉果魔改短剧专注影视经典的神改编创作：用三分钟一集的轻巧体量，让熟悉的桥段拐进意想不到的岔路。这里既有平台自制剧集，也有创作者投稿的共创作品，每一部都保留原作的骨架，换一副好玩的灵魂。</p>
+          <ul class="hero-tags">
+            <li>爆笑神改编</li>
+            <li>经典再演绎</li>
+            <li>三分钟一集</li>
+            <li>全民共创</li>
+          </ul>
+          <div class="hero-cta">
+            <a class="btn btn-accent" href="#theater">进入魔改剧场</a>
+            <a class="btn btn-ghost" href="#workshop" style="background:rgba(255,255,255,.10);color:#fff;border-color:rgba(255,255,255,.4)">我要投稿改一版</a>
+          </div>
+        </div>
+        <figure class="hero-card" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="蕉果魔改短剧剧场氛围：暗场灯光下的放映厅与观影座位" width="900" height="563" loading="eager">
+          <figcaption class="caption">
+            <span><strong>本周主推 · 老巷快打</strong><br>经典市井片段翻新，笑点密度拉满</span>
+            <span class="badge-live">更新中</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="平台概览数据">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat"><b>380+</b><span>魔改剧集上线</span></div>
+        <div class="stat"><b>1.6 亿</b><span>累计播放次数</span></div>
+        <div class="stat"><b>2.4 万</b><span>注册共创作者</span></div>
+        <div class="stat"><b>96%</b><span>观众完播好评率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 魔改剧场 -->
+  <section class="section" id="theater" aria-labelledby="theater-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">魔改剧场</span>
+        <h2 id="theater-title">正在热播的蕉果魔改短剧</h2>
+        <p class="lead">平台每周固定上新五部魔改短剧，题材横跨市井喜剧、古装反转、悬疑解构与合家欢。每部剧集都从一段观众熟悉的经典情节出发，用更当下的语言、更轻快的节奏，重新讲一遍我们以为早就知道的故事。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="剧集筛选">
+        <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter-btn" type="button" data-filter="市井喜剧" aria-pressed="false">市井喜剧</button>
+        <button class="filter-btn" type="button" data-filter="古装反转" aria-pressed="false">古装反转</button>
+        <button class="filter-btn" type="button" data-filter="悬疑解构" aria-pressed="false">悬疑解构</button>
+        <button class="filter-btn" type="button" data-filter="合家欢" aria-pressed="false">合家欢</button>
+        <div class="filter-search">
+          <label for="dramaSearch" class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索剧集</label>
+          <input id="dramaSearch" type="search" placeholder="搜索剧名或关键词…" autocomplete="off">
+          <button class="btn btn-primary" type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid-3" id="dramaGrid">
+        <article class="card drama-card" data-cat="市井喜剧" data-name="老巷快打">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="蕉果魔改短剧《老巷快打》市井巷弄场景海报" loading="lazy" width="700" height="394"></div>
+          <div class="card-body">
+            <h3>老巷快打</h3>
+            <p>街坊之间的老派恩怨，被改写成一场靠炒菜铲子决胜的武林大会，烟火气里全是笑点。</p>
+            <div class="card-meta"><span class="chip">市井喜剧</span><span>共 18 集</span><span>完结</span></div>
+          </div>
+        </article>
+        <article class="card drama-card" data-cat="古装反转" data-name="状元不打烊">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=700&q=70" alt="蕉果魔改短剧《状元不打烊》古装长廊场景剧照" loading="lazy" width="700" height="394"></div>
+          <div class="card-body">
+            <h3>状元不打烊</h3>
+            <p>金榜题名的状元郎不肯入仕，偏要在京城开一间夜宵铺子，把朝堂风云熬进一锅汤里。</p>
+            <div class="card-meta"><span class="chip">古装反转</span><span>共 24 集</span><span>更新至 20 集</span></div>
+          </div>
+        </article>
+        <article class="card drama-card" data-cat="悬疑解构" data-name="第七个证人">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="蕉果魔改短剧《第七个证人》悬疑夜戏光影剧照" loading="lazy" width="700" height="394"></div>
+          <div class="card-body">
+            <h3>第七个证人</h3>
+            <p>经典密室案被重新排布，七个证人的口供互相拆台，真相藏在所有人都忽略的那句废话里。</p>
+            <div class="card-meta"><span class="chip">悬疑解构</span><span>共 12 集</span><span>完结</span></div>
+          </div>
+        </article>
+        <article class="card drama-card" data-cat="合家欢" data-name="外婆的放映机">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="蕉果魔改短剧《外婆的放映机》老式放映机与胶片氛围" loading="lazy" width="700" height="394"></div>
+          <div class="card-body">
+            <h3>外婆的放映机</h3>
+            <p>一台老放映机能把旧片子改出新结局，祖孙俩用它替小镇居民补上那些没能说完的话。</p>
+            <div class="card-meta"><span class="chip">合家欢</span><span>共 16 集</span><span>更新至 16 集</span></div>
+          </div>
+        </article>
+        <article class="card drama-card" data-cat="市井喜剧" data-name="楼下小卖部">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1567449303078-57ad995bd17f?auto=format&fit=crop&w=700&q=70" alt="蕉果魔改短剧《楼下小卖部》街角小店与霓虹招牌" loading="lazy" width="700" height="394"></div>
+          <div class="card-body">
+            <h3>楼下小卖部</h3>
+            <p>一间小卖部承包整栋楼的情绪，老板用赊账本记录街坊秘密，也顺手改写了他们的结局。</p>
+            <div class="card-meta"><span class="chip">市井喜剧</span><span>共 20 集</span><span>完结</span></div>
+          </div>
+        </article>
+        <article class="card drama-card" data-cat="古装反转" data-name="锦衣夜行食堂">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=700&q=70" alt="蕉果魔改短剧《锦衣夜行食堂》古风街市夜景" loading="lazy" width="700" height="394"></div>
+          <div class="card-body">
+            <h3>锦衣夜行食堂</h3>
+            <p>本该刀光剑影的暗夜追杀，被一位厨子改成了深夜食堂局，刀口变成了刀工。</p>
+            <div class="card-meta"><span class="chip">古装反转</span><span>共 15 集</span><span>更新至 9 集</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="filter-empty" id="filterEmpty">没有找到匹配的魔改短剧，换个关键词试试，或切换到「全部」浏览。</p>
+
+      <h3 style="margin-top:2.6rem">魔改剧场的三条选剧原则</h3>
+      <div class="grid-3">
+        <div class="article-card">
+          <h3>保留原作的记忆点</h3>
+          <p>魔改不是推翻，而是先认下经典里最让人念念不忘的那一笔，再让它长出新的枝杈。观众认出熟悉的影子，笑点才立得住。</p>
+        </div>
+        <div class="article-card">
+          <h3>三分钟内完成一次翻转</h3>
+          <p>每集结尾必须留一个反转钩子，节奏紧、信息密，适合通勤和睡前的碎片时间。短，但不能薄。</p>
+        </div>
+        <div class="article-card">
+          <h3>笑完还能留一点回味</h3>
+          <p>蕉果魔改短剧的底色是轻喜剧，但轻不等于浅。我们在笑点之后留一秒钟的安静，让情绪落到人身上。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 创作工坊 -->
+  <section class="section" id="workshop" style="background:#eef5f0" aria-labelledby="workshop-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">创作工坊</span>
+        <h2 id="workshop-title">把你的脑洞，变成一集真正的魔改短剧</h2>
+        <p class="lead">蕉果魔改短剧的每一集，起点都是一句「如果当年他没那么做呢」。创作工坊把这句话拆成四个可执行的步骤，让观众与作者一起把灵感推成成片。</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <h3>选题认领</h3>
+          <p>从平台公开的经典片段库里挑一段，写下你想改的那一刻，并说明为什么想改。</p>
+        </div>
+        <div class="step">
+          <h3>一句话钩子</h3>
+          <p>用不超过二十个字概括新结局，工坊编辑会在两个工作日内给出可行性与节奏建议。</p>
+        </div>
+        <div class="step">
+          <h3>分镜共创</h3>
+          <p>与编剧、摄影组成临时小组，把三分钟拆成九个镜头，笑点、泪点各有位置。</p>
+        </div>
+        <div class="step">
+          <h3>上线与反馈</h3>
+          <p>成片进入魔改剧场试播，根据观众投票决定是否续订下一集，作者署名长期保留。</p>
+        </div>
+      </div>
+
+      <div class="panel" style="margin-top:1.8rem">
+        <div class="panel-grid">
+          <div>
+            <h3 style="margin-top:0">本周共创议题：如果她把那封信读完了</h3>
+            <p style="color:var(--ink-2)">议题来自观众投稿，已收到 214 条改写方案。工坊从中挑出三条方向完全不同的思路，面向全网征集完整剧本。点赞数最高的方案将直接进入分镜阶段，并获得蕉果魔改短剧的联合署名。</p>
+            <ul class="idea-box" id="ideaBox">
+              <li>
+                <span>方案 A · 信件被塞回抽屉，她用一辈子去猜</span>
+                <button class="like-btn" type="button" aria-pressed="false" data-count="128"><span class="heart" aria-hidden="true">♥</span><span class="num">128</span></button>
+              </li>
+              <li>
+                <span>方案 B · 她读完信，反而选择不赴约</span>
+                <button class="like-btn" type="button" aria-pressed="false" data-count="96"><span class="heart" aria-hidden="true">♥</span><span class="num">96</span></button>
+              </li>
+              <li>
+                <span>方案 C · 信是别人代写的，她去找代笔人</span>
+                <button class="like-btn" type="button" aria-pressed="false" data-count="173"><span class="heart" aria-hidden="true">♥</span><span class="num">173</span></button>
+              </li>
+            </ul>
+            <div class="share-bar">
+              <span class="share-label">把议题分享给朋友：</span>
+              <button class="btn btn-ghost" type="button" id="copyLinkBtn">复制议题链接</button>
+              <button class="btn btn-ghost" type="button" id="shareBtn">分享提示</button>
+            </div>
+          </div>
+          <div>
+            <h3 style="margin-top:0">投稿入口</h3>
+            <p style="color:var(--ink-2);font-size:.94rem">把你的方案写成三百字以内的梗概，注明想改编的段落与新的结局走向。所有投稿都会进入工坊评审池，通过初审的作者将在站内收到通知。</p>
+            <form id="submitForm" style="display:grid;gap:.7rem" novalidate>
+              <label for="authorName" style="font-size:.86rem;font-weight:700;color:var(--ink-2)">作者署名</label>
+              <input id="authorName" type="text" placeholder="你希望被记住的名字" style="font:inherit;padding:.7em .9em;border:1px solid var(--line);border-radius:10px;background:#f9fcfa">
+              <label for="ideaText" style="font-size:.86rem;font-weight:700;color:var(--ink-2)">一句话钩子</label>
+              <input id="ideaText" type="text" placeholder="不超过二十个字的新结局" style="font:inherit;padding:.7em .9em;border:1px solid var(--line);border-radius:10px;background:#f9fcfa">
+              <button class="btn btn-primary" type="submit" style="justify-self:start">提交方案</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 拆解评测 -->
+  <section class="section" id="reviews" aria-labelledby="reviews-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">拆解评测</span>
+        <h2 id="reviews-title">一部魔改短剧，是怎么被拆开看的</h2>
+        <p class="lead">我们请平台编剧与资深观众从不同角度聊魔改短剧：结构、语言、表演与观众心理。看懂拆解，再看剧集，笑点会多出一层。</p>
+      </div>
+
+      <div class="grid-2">
+        <article class="article-card">
+          <h3>节奏拆解：三分钟里的四次情绪波动</h3>
+          <p>以《老巷快打》第三集为例，开场十秒交代冲突，四十秒推到第一个误会，中段用一次静止制造悬念，最后二十秒完成反打。魔改短剧的密度不是靠堆台词，而是靠每一次情绪落点的间隔被精确压短。</p>
+          <div class="byline"><span>编剧组 · 阿禾</span><span class="dot" aria-hidden="true"></span><span>2026-11-28</span><span class="chip chip-accent">结构</span></div>
+        </article>
+        <article class="article-card">
+          <h3>语言拆解：为什么新台词听起来不违和</h3>
+          <p>魔改最怕两种错：台词太新，人物失真；台词太旧，观众分心。蕉果的做法是保留原角色的信息密度，只替换比喻和语气。旧衣服穿新词，违和感就消解了大半。</p>
+          <div class="byline"><span>台词顾问 · 迟岸</span><span class="dot" aria-hidden="true"></span><span>2026-11-21</span><span class="chip chip-accent">语言</span></div>
+        </article>
+        <article class="article-card">
+          <h3>表演拆解：演员如何在熟悉里演陌生</h3>
+          <p>参与魔改短剧的演员大多需要先看原作三遍，再刻意忘掉一半。留下的那部分是观众的记忆锚点，忘掉的那部分才是这次表演的空间。分寸感，是魔改短剧演员真正的功课。</p>
+          <div class="byline"><span>制片人 · 沈南枝</span><span class="dot" aria-hidden="true"></span><span>2026-11-16</span><span class="chip chip-accent">表演</span></div>
+        </article>
+        <article class="article-card">
+          <h3>观众拆解：我们为什么爱看结局被改掉</h3>
+          <p>观众对魔改短剧的偏爱，本质上是对确定性的温柔反抗。现实无法重来，故事可以。当熟悉的情节在第三分钟拐了个弯，观众获得的不只是笑，还有一次很轻微的情绪补偿。</p>
+          <div class="byline"><span>内容观察 · 林未</span><span class="dot" aria-hidden="true"></span><span>2026-11-09</span><span class="chip chip-accent">心理</span></div>
+        </article>
+      </div>
+
+      <h3 style="margin-top:2.6rem">被反复提到的四个细节</h3>
+      <div class="list-row">
+        <div class="row-card">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=500&q=70" alt="蕉果魔改短剧拍摄现场：摄影机与灯光设备调试" loading="lazy" width="500" height="375">
+          <div>
+            <h3>招牌式开场字幕</h3>
+            <p>蕉果魔改短剧的每集都以一句手写体短句开场，提示这一集改动的是哪一个关键节点。它像书页边上的批注，先给观众一个心理准备，笑点才落地。</p>
+          </div>
+          <div class="row-side"><span class="chip">细节</span></div>
+        </div>
+        <div class="row-card">
+          <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=500&q=70" alt="蕉果魔改短剧配乐录制：麦克风与调音台" loading="lazy" width="500" height="375">
+          <div>
+            <h3>旧旋律新编曲</h3>
+            <p>每个系列都会调用一段观众耳熟的老旋律，但配器全部重做。熟悉的调子进来，观众先放松；新的节奏接上，情绪又被推走。这是魔改短剧最容易被忽略的巧劲。</p>
+          </div>
+          <div class="row-side"><span class="chip">声音</span></div>
+        </div>
+        <div class="row-card">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=500&q=70" alt="蕉果魔改短剧观众社区线下放映活动氛围" loading="lazy" width="500" height="375">
+          <div>
+            <h3>弹幕式的创作者口白</h3>
+            <p>部分剧集在片尾加入主创口白，解释为什么这样改，甚至承认哪一版被放弃。这种坦白让观众与作者的距离被拉近，也让魔改短剧多了一层可讨论性。</p>
+          </div>
+          <div class="row-side"><span class="chip">互动</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观众社区 -->
+  <section class="section" id="community" style="background:#eef5f0" aria-labelledby="community-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">观众社区</span>
+        <h2 id="community-title">看完魔改短剧，观众都在聊什么</h2>
+        <p class="lead">社区是蕉果魔改短剧的第二现场。有人逐帧找彩蛋，有人认真写长评，也有人把剧里的台词改成自己的签名。下面这些评价来自近期活跃观众，未作修饰。</p>
+      </div>
+
+      <div class="quote-grid">
+        <div class="quote">
+          <p>「《老巷快打》把街坊吵架拍成了武打片节奏，看得我在地铁上笑出声。蕉果魔改短剧最厉害的地方是，它不急着解释，先让你笑，笑完才想起原版有多好。」</p>
+          <div class="who"><span class="avatar" aria-hidden="true">青</span><span>青苔 · 追剧 187 天</span></div>
+        </div>
+        <div class="quote">
+          <p>「我在创作工坊投了一个《状元不打烊》的支线方案，两周后收到编剧的修改意见。那种被认真对待的感觉，比剧集本身更让人想留下来。」</p>
+          <div class="who"><span class="avatar" aria-hidden="true">舟</span><span>小舟 · 共创作者</span></div>
+        </div>
+        <div class="quote">
+          <p>「魔改短剧不是恶搞，它有分寸。看《第七个证人》的时候我甚至怀疑自己记错了原版结局，回头重看才发现，人家只是把一句沉默挪了位置。」</p>
+          <div class="who"><span class="avatar" aria-hidden="true">岭</span><span>岭上 · 悬疑爱好者</span></div>
+        </div>
+        <div class="quote">
+          <p>「带孩子看《外婆的放映机》，他笑，我鼻酸。一部短剧能让两代人看到不同的东西，这就是我想反复回来看蕉果魔改短剧的原因。」</p>
+          <div class="who"><span class="avatar" aria-hidden="true">禾</span><span>禾子 · 会员观众</span></div>
+        </div>
+        <div class="quote">
+          <p>「每集三分钟，很适合通勤。但别在开会前看，容易笑到表情管理失败。魔改的梗密度是真的高，而且不是那种看一遍就腻的梗。」</p>
+          <div class="who"><span class="avatar" aria-hidden="true">白</span><span>白露 · 新用户</span></div>
+        </div>
+        <div class="quote">
+          <p>「片尾主创口白是我最期待的部分。他把为什么删掉某个笑点讲得很清楚，听完再回看那一段，反而觉得删得对。这种坦诚很少见。」</p>
+          <div class="who"><span class="avatar" aria-hidden="true">岩</span><span>岩页 · 长评作者</span></div>
+        </div>
+      </div>
+
+      <div class="panel" style="margin-top:1.8rem">
+        <div class="panel-grid">
+          <div>
+            <h3 style="margin-top:0">社区每周精选话题</h3>
+            <p style="color:var(--ink-2)">从 11 月的讨论里，我们挑出三个仍在持续更新的话题，欢迎带着你的版本加入。</p>
+            <ul class="idea-box" style="margin-top:.8rem">
+              <li><span># 哪一个魔改结局让你愿意相信一次</span><span class="chip">612 条讨论</span></li>
+              <li><span># 经典台词换一种说法还成立吗</span><span class="chip">438 条讨论</span></li>
+              <li><span># 我想看蕉果改这一段</span><span class="chip">1207 条讨论</span></li>
+            </ul>
+          </div>
+          <div>
+            <h3 style="margin-top:0">会员权益一览</h3>
+            <p style="color:var(--ink-2);font-size:.94rem">蕉果魔改短剧会员可提前 48 小时观看新剧集，参与每季度的线下试映会，并获得创作工坊优先评审通道。每月还会收到一份主创手记，记录本月删掉与保留下来的改动。</p>
+            <div class="share-bar">
+              <button class="btn btn-primary" type="button" id="joinBtn">加入会员候补</button>
+              <button class="btn btn-ghost" type="button" id="saveBtn" aria-pressed="false">收藏本页</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">帮助中心</span>
+        <h2 id="faq-title">关于蕉果魔改短剧的常见问题</h2>
+        <p class="lead">如果你第一次来，或者正准备投稿，下面这些回答能省掉一些来回。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">魔改短剧会涉及到原作版权吗？</button>
+          <div class="faq-a">平台只对已获授权或已进入公共领域的作品进行改编，涉及仍在版权保护期内的经典片段，均由版权方与平台共同签署改编协议后上线。投稿者提交方案时也需要注明素材来源，工坊会在初审阶段核实。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">每集只有三分钟，能讲完整故事吗？</button>
+          <div class="faq-a">魔改短剧不追求讲完一个长故事，而是聚焦一个关键转折点。每集是一个独立的情绪单元，多个单元串成系列。你可以在任何一集开始看，不会因为错过前情而看不懂。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">投稿被选中后，署名和收益怎么算？</button>
+          <div class="faq-a">成片上线时作者署名会出现在片头与剧集详情页，并长期保留。进入制作阶段的方案按平台共创协议获得稿酬与播放分成，具体比例在初审通过后由工坊编辑一对一说明。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以在手机上看吗？需要额外下载应用吗？</button>
+          <div class="faq-a">蕉果魔改短剧官网已做移动端适配，直接用手机浏览器打开即可观看，无需下载额外应用。会员账号在网页与小程序之间互通，收藏与观看进度会同步。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">剧集更新频率是怎样的？</button>
+          <div class="faq-a">平台每周五上新五部魔改短剧，连载剧集固定每周二、周五各更新一集。遇到节日或共创专题，会额外增加特别篇，具体排期可在魔改剧场页面查看。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">我不是专业编剧，也能参与共创吗？</button>
+          <div class="faq-a">可以。创作工坊的议题面向所有人开放，你只需要写清想改的那一刻和新的走向。工坊会提供结构模板和节奏参考，编辑也会在评审时给出具体修改建议，帮助你从想法走到剧本。</div>
+        </div>
+      </div>
+
+      <div class="cta" style="margin-top:2.4rem">
+        <div>
+          <h2 style="margin-bottom:.5em">下一集魔改短剧，也许就来自你的一句话</h2>
+          <p>订阅平台更新提醒，或者直接去创作工坊认领一个议题。蕉果魔改短剧相信，好故事不是被写完的，是被一次次重新讲出来的。</p>
+        </div>
+        <div>
+          <div class="cta-actions">
+            <a class="btn btn-accent" href="#workshop">去创作工坊</a>
+            <a class="btn btn-ghost" href="#theater" style="background:rgba(255,255,255,.10);color:#fff;border-color:rgba(255,255,255,.4)">回魔改剧场</a>
+          </div>
+          <p class="cta-note">本站内容为品牌展示页，剧集信息以平台正式上线版本为准。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>蕉果魔改短剧</h4>
+        <p>专注经典影视神改编的短剧平台。用三分钟一集的轻巧体量，让熟悉的故事长出新的结局，也让每一位观众有机会成为下一个故事的作者。</p>
+      </div>
+      <div>
+        <h4>观看</h4>
+        <ul>
+          <li><a href="#theater">魔改剧场</a></li>
+          <li><a href="#reviews">拆解评测</a></li>
+          <li><a href="#community">观众社区</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与</h4>
+        <ul>
+          <li><a href="#workshop">创作工坊</a></li>
+          <li><a href="#workshop">投稿入口</a></li>
+          <li><a href="#community">会员权益</a></li>
+          <li><a href="#community">社区话题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <ul>
+          <li><a href="#top">品牌介绍</a></li>
+          <li><a href="#reviews">主创手记</a></li>
+          <li><a href="#faq">版权说明</a></li>
+          <li><a href="#faq">联系方式</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 蕉果魔改短剧 · 保留所有权利</span>
+      <span>本页为品牌官方网站展示页面</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">
+  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "蕉果魔改短剧",
+  "description": "蕉果魔改短剧是专注经典影视神改编的短剧平台，提供魔改剧场在线观看、创作工坊投稿与观众社区互动。",
+  "url": "https://www.jiaoguo-mogai.example.com/",
+  "slogan": "把经典掰开揉碎，再长出一个好笑的新结局",
+  "foundingDate": "2021",
+  "areaServed": "CN",
+  "sameAs": []
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "蕉果魔改短剧",
+  "url": "https://www.jiaoguo-mogai.example.com/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.jiaoguo-mogai.example.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById("navToggle");
+  var navMenu = document.getElementById("navMenu");
+  if (navToggle && navMenu) {
+    navToggle.addEventListener("click", function () {
+      var open = navMenu.classList.toggle("open");
+      navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+      navToggle.setAttribute("aria-label", open ? "收起导航菜单" : "展开导航菜单");
+    });
+    navMenu.addEventListener("click", function (e) {
+      if (e.target.tagName === "A" && window.innerWidth <= 760) {
+        navMenu.classList.remove("open");
+        navToggle.setAttribute("aria-expanded", "false");
+      }
+    });
+  }
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg) {
+    if (!toast) return;
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toast.classList.remove("show");
+    }, 2200);
+  }
+
+  /* ---------- 剧集筛选 + 搜索 ---------- */
+  var filterBtns = document.querySelectorAll(".filter-btn");
+  var dramaCards = document.querySelectorAll(".drama-card");
+  var searchInput = document.getElementById("dramaSearch");
+  var searchBtn = document.getElementById("searchBtn");
+  var filterEmpty = document.getElementById("filterEmpty");
+  var currentFilter = "all";
+
+  function applyFilter() {
+    var q = (searchInput ? searchInput.value : "").trim().toLowerCase();
+    var visible = 0;
+    dramaCards.forEach(function (card) {
+      var cat = card.getAttribute("data-cat") || "";
+      var name = (card.getAttribute("data-name") || "").toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var catOk = currentFilter === "all" || cat === currentFilter;
+      var qOk = q === "" || name.indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? "" : "none";
+      if (show) visible++;
+    });
+    if (filterEmpty) {
+      filterEmpty.style.display = visible === 0 ? "block" : "none";
+    }
+  }
+
+  filterBtns.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      filterBtns.forEach(function (b) { b.setAttribute("aria-pressed", "false"); });
+      btn.setAttribute("aria-pressed", "true");
+      currentFilter = btn.getAttribute("data-filter") || "all";
+      applyFilter();
+    });
+  });
+
+  if (searchBtn) {
+    searchBtn.addEventListener("click", function () {
+      applyFilter();
+      var q = searchInput ? searchInput.value.trim() : "";
+      if (q) {
+        var visibleCount = 0;
+        dramaCards.forEach(function (c) { if (c.style.display !== "none") visibleCount++; });
+        showToast(visibleCount > 0 ? "找到 " + visibleCount + " 部相关魔改短剧" : "没有匹配剧集，试试其他关键词");
+      } else {
+        showToast("已显示全部魔改短剧");
+      }
+    });
+  }
+  if (searchInput) {
+    searchInput.addEventListener("input", applyFilter);
+    searchInput.addEventListener("keydown", function (e) {
+      if (e.key === "Enter") { e.preventDefault(); if (searchBtn) searchBtn.click(); }
+    });
+  }
+
+  /* ---------- 点赞数字变化 ---------- */
+  var likeBtns = document.querySelectorAll(".like-btn");
+  likeBtns.forEach(function (btn) {
+    var pressed = false;
+    var numEl = btn.querySelector(".num");
+    var base = parseInt(btn.getAttribute("data-count") || "0", 10);
+    if (numEl) numEl.textContent = base;
+    btn.addEventListener("click", function () {
+      pressed = !pressed;
+      btn.setAttribute("aria-pressed", pressed ? "true" : "false");
+      if (numEl) numEl.textContent = pressed ? base + 1 : base;
+      showToast(pressed ? "已为这个方案点赞" : "已取消点赞");
+    });
+  });
+
+  /* ---------- 复制链接 / 分享提示 ---------- */
+  var copyBtn = document.getElementById("copyLinkBtn");
+  if (copyBtn) {
+    copyBtn.addEventListener("click", function () {
+      var link = window.location.href.split("#")[0] + "#workshop";
+      var done = function () { showToast("议题链接已复制，去分享吧"); };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(link).then(done, function () { showToast("复制失败，请手动复制地址栏链接"); });
+      } else {
+        var tmp = document.createElement("textarea");
+        tmp.value = link;
+        document.body.appendChild(tmp);
+        tmp.select();
+        try { document.execCommand("copy"); done(); } catch (err) { showToast("复制失败，请手动复制地址栏链接"); }
+        document.body.removeChild(tmp);
+      }
+    });
+  }
+
+  var shareBtn = document.getElementById("shareBtn");
+  if (shareBtn) {
+    shareBtn.addEventListener("click", function () {
+      if (navigator.share) {
+        navigator.share({
+          title: "蕉果魔改短剧 · 本周共创议题",
+          text: "如果她把那封信读完了——来投一版你的新结局。",
+          url: window.location.href
+        }).catch(function () {});
+      } else {
+        showToast("点击浏览器地址栏即可分享本页");
+      }
+    });
+  }
+
+  /* ---------- 收藏状态切换 ---------- */
+  var saveBtn = document.getElementById("saveBtn");
+  if (saveBtn) {
+    saveBtn.addEventListener("click", function () {
+      var on = saveBtn.getAttribute("aria-pressed") === "true";
+      saveBtn.setAttribute("aria-pressed", on ? "false" : "true");
+      saveBtn.textContent = on ? "收藏本页" : "已收藏 ✓";
+      showToast(on ? "已取消收藏" : "已收藏本页，稍后可在会员中心查看");
+    });
+  }
+
+  /* ---------- 会员候补 ---------- */
+  var joinBtn = document.getElementById("joinBtn");
+  if (joinBtn) {
+    joinBtn.addEventListener("click", function () {
+      joinBtn.textContent = "已加入候补 ✓";
+      joinBtn.disabled = true;
+      showToast("候补申请已记录，开放后第一时间通知你");
+    });
+  }
+
+  /* ---------- 投稿表单反馈 ---------- */
+  var submitForm = document.getElementById("submitForm");
+  if (submitForm) {
+    submitForm.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var name = document.getElementById("authorName");
+      var idea = document.getElementById("ideaText");
+      if (!name.value.trim()) { showToast("请先填写作者署名"); name.focus(); return; }
+      if (!idea.value.trim()) { showToast("请写一句新结局的钩子"); idea.focus(); return; }
+      showToast("方案已提交，工坊会在两个工作日内查看");
+      submitForm.reset();
+    });
+  }
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  var faqBtns = document.querySelectorAll(".faq-q");
+  faqBtns.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var expanded = btn.getAttribute("aria-expanded") === "true";
+      var answer = btn.nextElementSibling;
+      btn.setAttribute("aria-expanded", expanded ? "false" : "true");
+      if (answer) answer.classList.toggle("open", !expanded);
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var backTop = document.getElementById("backTop");
+  if (backTop) {
+    window.addEventListener("scroll", function () {
+      if (window.pageYOffset > 500) backTop.classList.add("show");
+      else backTop.classList.remove("show");
+    }, { passive: true });
+    backTop.addEventListener("click", function () {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  }
+
+  /* ---------- 当前锚点高亮 ---------- */
+  var navLinks = document.querySelectorAll(".nav-menu a[href^='#']");
+  var sections = [];
+  navLinks.forEach(function (a) {
+    var id = a.getAttribute("href").slice(1);
+    var el = document.getElementById(id);
+    if (el) sections.push({ link: a, el: el });
+  });
+  if ("IntersectionObserver" in window && sections.length) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          sections.forEach(function (s) { s.link.removeAttribute("aria-current"); });
+          var match = sections.filter(function (s) { return s.el === entry.target; })[0];
+          if (match) match.link.setAttribute("aria-current", "page");
+        }
+      });
+    }, { rootMargin: "-45% 0px -45% 0px" });
+    sections.forEach(function (s) { io.observe(s.el); });
+  }
+})();
+</script>
+</body>
+</html>
